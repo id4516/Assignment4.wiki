@@ -46,8 +46,8 @@ we started by differentiating between what is stored and what is a memory, then 
 
 ## chapter 9 : <br>
 Chapter 9 is operating systems  <br>
-
 we started our chapter by explaining the purpose of an operating system, we described what is a start-up process and what are the shutdown options on computer and mobile devices, then explained how the interface is provided by the operating system and how it operates and manage memory and coordinate tasks, then described how the operating system gives the right to the user to configure the device and make an internet connection and monitor performance then identified file management. then explained how an operating system enables users to control a network and security then we went over the features of several desktop operating systems and we briefly described different types of server operating systems and in the end, we just summarized the features and users of mobile operating systems. <br>
+![image 4](https://github.com/id4516/Assignment4/blob/master/Assignment4/Documentation/computinginfotechprogram.jpg)
 
 ## chapter 10 : <br>
 Chapter 10 is communicating digital content  <br> 
@@ -65,6 +65,8 @@ in this chapter we started by talking about the nonpositional number and positio
 chapter 13 is registers . <br>
 In this chapter we will only speak about CPU , Memory , Registers , Clock speed , cache memory and data bus <br>
 
+![image 5](https://github.com/id4516/Assignment4/blob/master/Assignment4/Documentation/computer-information-systems-vs-information-technology-illustration.jpg)
+
 ## Assignments : 
 Assignment number 1 i worked on Android Vs IOS applications <br>
 Assignment number 2 i worked on Multithreading in Operating Systems <br>
@@ -73,7 +75,6 @@ Assignment number 3 i worked on Ms-Access Database With MySql Queries <br>
 
 ## Project : <br>
 I'm with a group of people and we will work on the development of 5G all over the world.
-
 
 
 ## Methodology: <br>
