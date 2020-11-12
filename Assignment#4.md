@@ -1,6 +1,6 @@
-# Summarizing what I've learned this semester <br>
-
 ![image](https://github.com/id4516/Assignment4/blob/master/Documentation/download.png)
+
+# Summarizing what I've learned this semester <br>
 
 ## Abstract : <br>
 What I've learned from this course this year and how it helped me to have more knowledge in the work of computer science.<br>
