@@ -1,9 +1,3 @@
-Ismail Diyani
-Intro to CIS 
-Professor Sayed
-Link  : https://github.com/id4516/Assignment4/wiki/Assignment%234
-
-
 # Summarizing what I've learned this semester <br>
 
 ![image](https://github.com/id4516/Assignment4/blob/master/Documentation/download.png)
