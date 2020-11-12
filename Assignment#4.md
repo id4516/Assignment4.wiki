@@ -19,6 +19,8 @@ First, we started by discussing the evolution of the internet, we also described
 Chapter 3 was Discovering Computers Technology in a World of Computers, Mobile Devices, and the Internet <br>
 First, we started by discussing and describing the characteristics and how to use a desktop, a laptop, a tablet, then we described the characters and the types of servers, we differentiate between POS terminal and Atm and self kiosk then we described the cloud servers and how they're used and the last thing in this chapter was describing the characteristics of the use of a smartphone, digital camera, portable media players and ebook reader. <br>
 
+![image 2](https://github.com/id4516/Assignment4/blob/master/Assignment4/Documentation/csis-banner.jpg)
+
 ## Chapter 4 : <br>
 Chapter 4 was Programs and apps  <br>
 First, we identified the different categories of program and apps then we described the interaction of an operating system with applications and hardware then we differentiate the ways to acquire programs and apps,  we identified the key features of the applications than at the end we identified the features of multi-media and graphics applications. <br>
@@ -26,6 +28,8 @@ First, we identified the different categories of program and apps then we descri
 ## chapter 5 : <br>
 Chapter 5 was Digital safety and security  <br>
 First, we started by identifying how to keep hardware safe from theft, vandalism, and failure, then we explained how is possible the options available for backing up then we identified all the risks and the safeguards that are associated with all types of wireless communications,  we identified green computing, codes of conduct and property of right and at the end of the chapter, we discussed the problem that faces the information privacy. <br>
+
+![image 3](https://github.com/id4516/Assignment4/blob/master/Assignment4/Documentation/cis-hero1.jpg)
 
 ## Chapter 6 : <br>
 Chapter 6 is computing components  <br>
