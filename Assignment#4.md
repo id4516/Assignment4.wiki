@@ -1,5 +1,13 @@
+Ismail Diyani
+Intro to CIS 
+Professor Sayed
+Link  : https://github.com/id4516/Assignment4/wiki/Assignment%234
+
+
 # Summarizing what I've learned this semester <br>
+
 ![image](https://github.com/id4516/Assignment4/blob/master/Documentation/download.png)
+
 ## Abstract : <br>
 What I've learned from this course this year and how it helped me to have more knowledge in the work of computer science.<br>
 
@@ -8,11 +16,11 @@ I will talk about how the class affected me in the right way and how much it hel
 
 ## Chapter 1 : <br>
 Chapter 1 was  an introduction to today's technologies: <br>
-first, we started by understanding the difference between a laptop, a computer, a tablet, and a server, then we shifted to understanding the purpose of use of those technologies such as the use of a smartphone,  digital camera, e-book readers, and game devices, we described the definition between a data and a piece of information, we also went over and explained the different input types. We understand the difference between the web and the internet and we went over the relation between web, webpages, website, and webservers. and the last thing was to explain what a browser is, what is a search engine, and what is an online social network. <br>
+first, we started by understanding the difference between a laptop, a computer, a tablet, and a server, then we shifted to understanding the purpose of use of those technologies such as the use of a smartphone,  digital camera, e-book readers, and game devices, we described the definition between a data and a piece of information, we also went over and explained the different input types. We understand the difference between the web and the internet and we went over the relation between web, webpages, website, and web servers. and the last thing was to explain what a browser is, what is a search engine, and what is an online social network. <br>
 
 ## Chapter 2 : <br>
 Chapter 2 was connecting and communicating online: <br>
-First, we started by discussing the evolution of the internet, we also described the different broadband internet connections then we described what is the purpose of an IP address and the relationship that the IP have with the Domaine name. We also described the features of a browser  and identified the components of a web address then at the end of the chapter we went over and described the ways to write an effective text search <br>
+First, we started by discussing the evolution of the internet, we also described the different broadband internet connections then we described what is the purpose of an IP address and the relationship that the IP have with the Domain name. We also described the features of a browser  and identified the components of a web address then at the end of the chapter we went over and described the ways to write an effective text search <br>
 
 ## Chapter 3 : <br>
 Chapter 3 was Discovering Computers Technology in a World of Computers, Mobile Devices, and the Internet <br>
@@ -28,7 +36,7 @@ First, we started by identifying how to keep hardware safe from theft, vandalism
 
 ## Chapter 6 : <br>
 Chapter 6 is computing components  <br>
-in this chapter we started by describing the device cases for mobile and computer and the content that they protect then  then we went over multi-core processors, components of the processor, and what are the four steps in a machine circle, we also identified the character of the personal computer CPU's that are available in the market and the way they are cooled, we also went over the services of cloud computing then we defined what a bit is and how a regrouping of bits represent a data,  we explained how program and application instructions move to and out of the memory, we differentiate the types of memories and we describe the use of adapter card, USB adapters, the function of a bus  and power supply and batteries than at the end we described how to care for computer and mobile devices  <br>
+in this chapter we started by describing the device cases for mobile and computer and the content that they protect then  then we went over multi-core processors, components of the processor, and what are the four steps in a machine circle, we also identified the character of the personal computer CPUs that are available in the market and the way they are cooled, we also went over the services of cloud computing then we defined what a bit is and how a regrouping of bits represent a data,  we explained how program and application instructions move to and out of the memory, we differentiate the types of memories and we describe the use of adapter card, USB adapters, the function of a bus  and power supply and batteries than at the end we described how to care for computer and mobile devices  <br>
 
 ## chapter 7 : <br>
 in chapter 7 we will talk about a different type of input and output, 
@@ -62,21 +70,20 @@ In this chapter we will only speak about CPU , Memory , Registers , Clock speed 
 
 ## Assignments : 
 Assignment number 1 i worked on Android Vs IOS applications <br>
-Assignment number 2 i worked on Multi-Threading in Operating Systems <br>
+Assignment number 2 i worked on Multithreading in Operating Systems <br>
 Assignment number 3 i worked on Ms-Access Database With MySql Queries <br>
 
 
 ## Project : <br>
-I'm with a group of people and we will work about the devolopment of 5G all over the world.
+I'm with a group of people and we will work on the development of 5G all over the world.
 
 
 
 ## Methodology: <br>
 I've learned a lot  in  this class from slides , exam and the assignments we did in this class and also the project about 55G that im worked on with my classmates 
 
-
 ## Result : <br>
-Improve My knowledge and refreshed my information about computer information science with doing assignments , working on a projext and going over the slides in class and outside of the class. <br>
+Improve My knowledge and refreshed my information about computer information science with doing assignments , working on a project and going over the slides in class and outside of the class. <br>
 
 ##  Conclusion : <br> 
 I concluded that this class was a great one this semester i've learned a lot of new stuff that i will use in mu future classes in the CIS field
@@ -86,5 +93,3 @@ I concluded that this class was a great one this semester i've learned a lot of 
 
 ## References : <br>
 Slides and knowledge in class <br>
-
-
