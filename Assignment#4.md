@@ -60,18 +60,31 @@ in this chapter we started by talking about the nonpositional number and positio
 chapter 13 is registers . <br>
 In this chapter we will only speak about CPU , Memory , Registers , Clock speed , cache memory and data bus <br>
 
+## Assignments : 
+Assignment number 1 i worked on Android Vs IOS applications <br>
+Assignment number 2 i worked on Multi-Threading in Operating Systems <br>
+Assignment number 3 i worked on Ms-Access Database With MySql Queries <br>
+
+
+## Project : <br>
+I'm with a group of people and we will work about the devolopment of 5G all over the world.
+
+
 
 ## Methodology: <br>
+I've learned a lot  in  this class from slides , exam and the assignments we did in this class and also the project about 55G that im worked on with my classmates 
+
 
 ## Result : <br>
-
+Improve My knowledge and refreshed my information about computer information science with doing assignments , working on a projext and going over the slides in class and outside of the class. <br>
 
 ##  Conclusion : <br> 
-
+I concluded that this class was a great one this semester i've learned a lot of new stuff that i will use in mu future classes in the CIS field
 
 ## Future Works : <br>
-
+ Taking more classes in CIS to have more knowledge in this field <br>
 
 ## References : <br>
+Slides and knowledge in class <br>
 
 
